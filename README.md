@@ -2,7 +2,7 @@
 
 Telecommunications and Signal Processing engineer with a strong interest in artificial intelligence, machine learning, and building reliable AI-powered products.
 
-I enjoy working across the full development cycle—from data processing and model evaluation to backend APIs and user-facing applications.
+I enjoy working across the full development cycle, from data processing and model evaluation to backend APIs and user-facing applications.
 
 ## 🚀 What I'm Working On
 
