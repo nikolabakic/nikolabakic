@@ -1,7 +1,6 @@
 # Hi, I'm Nikola Bakić
 
-Machine Learning Engineer at Sixsentix and 4th-year Telecommunications &
-Signal Processing student at the University of Novi Sad.
+4th-year Telecommunications & Signal Processing student at the University of Novi Sad.
 
 I build evaluation-driven AI systems, with a current focus on RAG,
 information retrieval, LLM evaluation, and end-to-end ML applications.
